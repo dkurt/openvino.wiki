@@ -6,7 +6,7 @@ Here you may find a list of Open Source projects which has OpenVINO backend to a
 |-|-|
 | [Google DeepVariant](https://github.com/google/deepvariant/) | Variant calling, genomics |
 | [Oxford Nanopore Bonito](https://github.com/nanoporetech/bonito/pull/52) | Basecaller for Oxford Nanopore Reads, genomics |
-| [DeepChem](https://github.com/deepchem/deepchem) | Drug discovery, materials science, quantum chemistry, and biology |
+| [DeepChem](https://github.com/deepchem/deepchem/pull/2332) | Drug discovery, materials science, quantum chemistry, and biology |
 
 
 [+ Request to add a project](https://github.com/openvinotoolkit/openvino/issues)
